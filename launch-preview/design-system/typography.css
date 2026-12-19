@@ -1,0 +1,50 @@
+/* Frutiger is resolved from the device. Source Sans 3 supplies the bundled fallback. */
+@font-face {
+  font-family: "Still Frutiger";
+  font-weight: 400;
+  font-style: normal;
+  src: local("Neue Frutiger One Regular"), local("NeueFrutigerOne-Regular"), local("Neue Frutiger World Regular"), local("NeueFrutigerWorld-Regular");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Still Frutiger";
+  font-weight: 600;
+  font-style: normal;
+  src: local("Neue Frutiger One Medium"), local("NeueFrutigerOne-Medium"), local("Neue Frutiger World Medium"), local("NeueFrutigerWorld-Medium");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Still Frutiger";
+  font-weight: 700;
+  font-style: normal;
+  src: local("Neue Frutiger One Bold"), local("NeueFrutigerOne-Bold"), local("Neue Frutiger World Bold"), local("NeueFrutigerWorld-Bold");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Baskervville;
+  font-weight: 400;
+  font-style: normal;
+  src: url("fonts/display/Baskervville.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Still Sans";
+  font-weight: 300;
+  font-style: normal;
+  src: url("fonts/SourceSans3-Light.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  --st-humanist-font: "Still Frutiger", "Still Sans", system-ui, sans-serif;
+  --st-web-sans: "Still Sans", system-ui, sans-serif;
+  --st-web-copy-weight: 300;
+  --st-web-copy-leading: 1.55;
+  --st-web-display: Baskervville, Georgia, serif;
+  --st-web-display-leading: 1.06;
+  --st-web-display-tracking: -.008em;
+}
